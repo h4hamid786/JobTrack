@@ -7,9 +7,12 @@ const api = axios.create({
     },
 });
 
+console.log("API URL : ",import.meta.env.VITE_API_URL);
+
 api.interceptors.request.use(
     (config) => {
         const token = sessionStorage.getItem("token");
+
 
         if(token){
             config.headers.Authorization = `Bearer ${token}`;
