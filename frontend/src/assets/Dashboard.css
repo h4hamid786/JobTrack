@@ -1,0 +1,255 @@
+
+/* Global Dashboard */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.dashboard-layout {
+    display: flex;
+    min-height: 100vh;
+    background: #f5f7fb;
+    font-family: Inter, "Segoe UI", sans-serif;
+    color: #1e293b;
+}
+
+/* Sidebar */
+
+.dashboard-sidebar {
+    width: 260px;
+    min-height: 100vh;
+    background: #111827;
+    color: #ffffff;
+    padding: 28px 18px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+/* Brand */
+
+.sidebar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 10px;
+    margin-bottom: 55px;
+}
+
+.brand-icon {
+    width: 38px;
+    height: 38px;
+    background: #6366f1;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.sidebar-brand h2 {
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+/* Navigation */
+
+.sidebar-heading {
+    color: #94a3b8;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    padding: 0 12px;
+    margin-bottom: 15px;
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 13px 14px;
+    text-decoration: none;
+    color: #aeb9ca;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.nav-link span {
+    font-size: 19px;
+    width: 22px;
+    text-align: center;
+}
+
+.nav-link:hover {
+    background: #263247;
+    color: #ffffff;
+}
+
+.nav-link.active {
+    background: #4f46e5;
+    color: #ffffff;
+}
+
+/* Sidebar Bottom */
+
+.sidebar-bottom {
+    margin-top: auto;
+    padding-top: 25px;
+    border-top: 1px solid #293548;
+}
+
+.logout-button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 9px;
+    background: transparent;
+    color: #fca5a5;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    transition: 0.2s;
+}
+
+.logout-button span {
+    font-size: 19px;
+}
+
+.logout-button:hover {
+    background: #3b252c;
+    color: #ffffff;
+}
+
+/* Main Area */
+
+.dashboard-main {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Header */
+
+.dashboard-header {
+    min-height: 105px;
+    padding: 25px 40px;
+    background: #ffffff;
+    border-bottom: 1px solid #e8edf4;
+    display: flex;
+    align-items: center;
+}
+
+.dashboard-header h1 {
+    font-size: 25px;
+    font-weight: 700;
+    color: #172033;
+    margin-bottom: 6px;
+}
+
+.dashboard-header p {
+    font-size: 13px;
+    color: #8490a3;
+}
+
+/* Page Content */
+
+.dashboard-content {
+    padding: 35px 40px;
+    width: 100%;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .dashboard-sidebar {
+        width: 205px;
+        padding: 22px 12px;
+    }
+
+    .sidebar-brand h2 {
+        font-size: 18px;
+    }
+
+    .dashboard-header {
+        padding: 22px;
+    }
+
+    .dashboard-content {
+        padding: 25px 20px;
+    }
+}
+
+@media (max-width: 550px) {
+
+    .dashboard-layout {
+        flex-direction: column;
+    }
+
+    .dashboard-sidebar {
+        width: 100%;
+        min-height: auto;
+        padding: 15px;
+    }
+
+    .sidebar-brand {
+        margin-bottom: 20px;
+    }
+
+    .sidebar-heading {
+        margin-bottom: 8px;
+    }
+
+    .sidebar-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .nav-link {
+        padding: 10px;
+        font-size: 12px;
+        gap: 6px;
+    }
+
+    .nav-link span {
+        font-size: 16px;
+        width: auto;
+    }
+
+    .sidebar-bottom {
+        margin-top: 15px;
+        padding-top: 10px;
+    }
+
+    .logout-button {
+        padding: 9px;
+    }
+
+    .dashboard-header {
+        min-height: 85px;
+        padding: 18px;
+    }
+
+    .dashboard-header h1 {
+        font-size: 21px;
+    }
+
+    .dashboard-content {
+        padding: 20px 15px;
+    }
+}

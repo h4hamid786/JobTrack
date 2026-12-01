@@ -1,0 +1,432 @@
+
+.home-page {
+  width: 100%;
+  color: #1e293b;
+  background: #ffffff;
+}
+
+/* Hero Section */
+
+.hero-section {
+  max-width: 1200px;
+  margin: auto;
+  padding: 90px 24px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
+}
+
+.hero-badge {
+  display: inline-block;
+  padding: 9px 16px;
+  background: #eff6ff;
+  color: #2563eb;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 22px;
+}
+
+.hero-content h1 {
+  font-size: 52px;
+  line-height: 1.2;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 22px;
+}
+
+.hero-content h1 span {
+  color: #2563eb;
+}
+
+.hero-content > p {
+  color: #64748b;
+  font-size: 17px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+  max-width: 540px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+  display: inline-block;
+  padding: 14px 23px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.primary-btn {
+  background: #2563eb;
+  color: white;
+}
+
+.primary-btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.secondary-btn {
+  border: 1px solid #cbd5e1;
+  color: #334155;
+}
+
+.secondary-btn:hover {
+  background: #f1f5f9;
+}
+
+.hero-note {
+  color: #94a3b8;
+  margin-top: 25px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* Dashboard Preview */
+
+.hero-visual {
+  display: flex;
+  justify-content: center;
+}
+
+.dashboard-preview {
+  width: 100%;
+  max-width: 500px;
+  padding: 25px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.10);
+}
+
+.preview-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.preview-header h3 {
+  font-size: 17px;
+  color: #0f172a;
+}
+
+.preview-header span {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.preview-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.preview-card {
+  background: #f8fafc;
+  padding: 15px 10px;
+  border-radius: 10px;
+}
+
+.preview-card span {
+  color: #64748b;
+  font-size: 11px;
+}
+
+.preview-card h2 {
+  font-size: 27px;
+  margin: 8px 0;
+  color: #2563eb;
+}
+
+.preview-card small {
+  font-size: 10px;
+  color: #94a3b8;
+}
+
+.preview-list h3 {
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: #0f172a;
+}
+
+.preview-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.preview-item strong {
+  font-size: 13px;
+  color: #334155;
+}
+
+.preview-item p {
+  color: #94a3b8;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.status {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.interview {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.pending {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.selected {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+/* Common Section Heading */
+
+.section-heading {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 50px;
+}
+
+.section-heading > span {
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.section-heading h2 {
+  color: #0f172a;
+  font-size: 34px;
+  margin: 15px 0;
+}
+
+.section-heading p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* Features Section */
+
+.features-section {
+  background: #f8fafc;
+  padding: 85px 24px;
+}
+
+.features-grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.feature-card {
+  background: white;
+  padding: 30px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.07);
+  border-color: #bfdbfe;
+}
+
+.feature-icon {
+  width: 48px;
+  height: 48px;
+  background: #eff6ff;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 23px;
+  margin-bottom: 20px;
+}
+
+.feature-card h3 {
+  color: #0f172a;
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.feature-card p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* How It Works */
+
+.how-section {
+  padding: 85px 24px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.step-card {
+  padding: 30px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: white;
+}
+
+.step-number {
+  color: #2563eb;
+  font-size: 34px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.step-card h3 {
+  color: #0f172a;
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.step-card p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* CTA Section */
+
+.cta-section {
+  background: #1e40af;
+  padding: 75px 24px;
+  text-align: center;
+  color: white;
+}
+
+.cta-section h2 {
+  font-size: 34px;
+  margin-bottom: 18px;
+}
+
+.cta-section p {
+  max-width: 650px;
+  margin: 0 auto 30px;
+  color: #dbeafe;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+.cta-button {
+  display: inline-block;
+  background: white;
+  color: #1d4ed8;
+  text-decoration: none;
+  padding: 14px 25px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.cta-button:hover {
+  background: #eff6ff;
+  transform: translateY(-3px);
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+  .hero-section {
+    grid-template-columns: 1fr;
+    padding: 65px 24px;
+  }
+
+  .hero-content {
+    text-align: center;
+  }
+
+  .hero-content > p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-content h1 {
+    font-size: 42px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-content h1 {
+    font-size: 34px;
+  }
+
+  .features-grid,
+  .steps-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading h2 {
+    font-size: 27px;
+  }
+
+  .dashboard-preview {
+    padding: 16px;
+  }
+
+  .preview-stats {
+    gap: 7px;
+  }
+
+  .preview-card {
+    padding: 10px 7px;
+  }
+
+  .preview-card h2 {
+    font-size: 22px;
+  }
+
+  .preview-card span {
+    font-size: 9px;
+  }
+
+  .cta-section h2 {
+    font-size: 27px;
+  }
+}

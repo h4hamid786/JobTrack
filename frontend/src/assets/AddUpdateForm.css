@@ -1,0 +1,163 @@
+
+/* Main Containers */
+.add-application-container,
+.update-application-container {
+    width: 100%;
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+}
+
+/* Headings */
+.add-application-title,
+.update-application-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* Forms */
+.add-application-form,
+.update-application-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Form Input Groups */
+.add-application-form .form-input,
+.update-application-form .form-input {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Labels */
+.add-application-form label,
+.update-application-form label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+}
+
+/* Inputs, Selects and Textareas */
+.add-application-form input,
+.add-application-form select,
+.add-application-form textarea,
+.update-application-form input,
+.update-application-form select,
+.update-application-form textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 14px;
+    color: #1e293b;
+    background: #ffffff;
+    outline: none;
+    transition: 0.2s ease;
+    box-sizing: border-box;
+}
+
+/* Focus */
+.add-application-form input:focus,
+.add-application-form select:focus,
+.add-application-form textarea:focus,
+.update-application-form input:focus,
+.update-application-form select:focus,
+.update-application-form textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* Textarea */
+.add-application-form textarea,
+.update-application-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* Error Messages */
+.add-application-form #error-message,
+.update-application-form #error-message {
+    color: #dc2626;
+    font-size: 12px;
+    margin: 0;
+}
+
+/* Add Application Button */
+.add-application-form button {
+    padding: 12px 20px;
+    background: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.add-application-form button:hover {
+    background: #1d4ed8;
+}
+
+/* Update Application Buttons */
+.update-application-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.update-application-buttons button {
+    flex: 1;
+    padding: 12px 20px;
+    background: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.update-application-buttons button:hover {
+    background: #1d4ed8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .add-application-container,
+    .update-application-container {
+        padding: 20px;
+        margin: 15px auto;
+    }
+
+    .add-application-title,
+    .update-application-title {
+        font-size: 23px;
+    }
+}
+
+@media (max-width: 480px) {
+    .add-application-container,
+    .update-application-container {
+        padding: 15px;
+    }
+
+    .add-application-title,
+    .update-application-title {
+        font-size: 21px;
+    }
+
+    .update-application-buttons {
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,189 @@
+
+/* Main Authentication Page */
+
+.auth-page {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+    background: #f8fafc;
+}
+
+/* Authentication Card */
+
+.auth-card {
+    width: 100%;
+    max-width: 450px;
+    background: #ffffff;
+    padding: 40px;
+    border: 1px solid #e2e8f0;
+    border-radius: 15px;
+    box-shadow: 0 10px 35px rgba(15, 23, 42, 0.07);
+}
+
+/* Header */
+
+.auth-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.auth-title {
+    color: #0f172a;
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.auth-description {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Form */
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+}
+
+/* Login and Register Form */
+
+.login-form,
+.register-form {
+    width: 100%;
+}
+
+/* Account Switch Text */
+
+.auth-switch-text {
+    text-align: center;
+    color: #64748b;
+    font-size: 14px;
+    margin-top: 25px;
+}
+
+.auth-link {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.auth-link:hover {
+    color: #1d4ed8;
+    text-decoration: underline;
+}
+
+/* Login Specific */
+
+.login-card {
+    max-width: 430px;
+}
+
+/* Register Specific */
+
+.register-card {
+    max-width: 450px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 500px) {
+    .auth-page {
+        padding: 35px 15px;
+    }
+
+    .auth-card {
+        padding: 28px 20px;
+    }
+
+    .auth-title {
+        font-size: 25px;
+    }
+
+    .auth-description {
+        font-size: 13px;
+    }
+}
+
+/* Input Container */
+
+.form-input {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+/* Input Label */
+
+.form-input label {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Input Field */
+
+.form-input input {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    outline: none;
+    background: #ffffff;
+    color: #1e293b;
+    font-size: 14px;
+    font-family: inherit;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+.form-input input::placeholder {
+    color: #94a3b8;
+}
+
+.form-input input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* Error Message */
+
+#error-message {
+    color: #dc2626;
+    font-size: 12px;
+    margin-top: 7px;
+    font-weight: 500;
+}
+
+/* Button Component */
+
+.auth-form button {
+    width: 100%;
+    padding: 14px;
+    background: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.auth-form button:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+.auth-form button:active {
+    transform: translateY(0);
+}
